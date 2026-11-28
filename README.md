@@ -13,6 +13,10 @@ KOL **Thế Hoàng** chia sẻ tin tức và kiến thức về **bất động 
 - Mỗi ngày làm video tin tức, bất động sản và chính sách mới.
 - Xây quy trình làm video bằng AI: Muse AI tạo clip, ChatGPT Codex và Claude hỗ trợ dựng, đăng bài tự động.
 
+## 📚 Bài học edit video
+
+Toàn bộ quy tắc và bài học dựng video của mình: [bai-hoc-edit-video](bai-hoc-edit-video/README.md)
+
 ## 💬 Mời bạn
 
 Xem video, để lại ý kiến ở phần bình luận để mình cùng trao đổi nhé.
