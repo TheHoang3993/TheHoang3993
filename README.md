@@ -1,16 +1,18 @@
-## Hi there 👋
+# Xin chào, mình là Thế Hoàng 👋
 
-<!--
-**TheHoang3993/TheHoang3993** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+KOL **Thế Hoàng** chia sẻ tin tức và kiến thức về **bất động sản, kinh tế và chính sách** (luật đất đai, thuế, lãi suất...) qua các video ngắn dễ hiểu.
 
-Here are some ideas to get you started:
+## 📺 Kênh của mình
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- TikTok: [@thehoang.dautu](https://www.tiktok.com/@thehoang.dautu)
+- YouTube: [Kênh Thế Hoàng](https://www.youtube.com/channel/UC2AsqLzG41Hm5H9HfV5qOZg)
+- Facebook: [Fanpage Thế Hoàng](https://www.facebook.com/1264000123452410)
+
+## 🛠️ Mình đang làm
+
+- Mỗi ngày làm video tin tức, bất động sản và chính sách mới.
+- Xây quy trình làm video bằng AI: Muse AI tạo clip, ChatGPT Codex và Claude hỗ trợ dựng, đăng bài tự động.
+
+## 💬 Mời bạn
+
+Xem video, để lại ý kiến ở phần bình luận để mình cùng trao đổi nhé.
